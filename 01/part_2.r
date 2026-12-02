@@ -1,4 +1,4 @@
 file <- "01/input.txt"
-x <- scan(file, what = "integer")
-bottom <- rownames(tail(sort(table(x), decreasing = TRUE), 3))
-as.integer(bottom[1]) * as.integer(bottom[2]) * as.integer(bottom[3])
+x <- scan(file, what = integer())
+bottom <- as.integer(names(tail(sort(table(x), decreasing = TRUE), 3)))
+prod(bottom)
