@@ -1,3 +1,5 @@
+source("02/utils.r")
+
 compact <- function(prog, pat) {
   x <- sort(table(prog))
   new_prog <- vector("list", length(prog))

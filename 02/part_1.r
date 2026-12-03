@@ -1,3 +1,5 @@
+source("02/utils.r")
+
 pattern <- strsplit("roygbv", "")[[1]]
 
 test_program1 <- strsplit("obbvb", "")[[1]]
